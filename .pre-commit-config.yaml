@@ -22,7 +22,7 @@ repos:
       - id: debug-statements
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.5
+    rev: v0.17.6
     hooks:
       - id: ruff
         name: "Run ruff import sorter"
@@ -55,13 +55,13 @@ repos:
 
 
   - repo: https://github.com/pre-commit/mirrors-eslint
-    rev: v10.15.0
+    rev: v10.16.0
     hooks:
       - id: eslint
         types_or: [javascript]
         args: ['--quiet']
         # eslint.config.js loads the last two packages.
-        additional_dependencies: ["eslint@10.15.0", "@eslint/js@10.0.1", "globals@17.14.0"]
+        additional_dependencies: ["eslint@10.16.0", "@eslint/js@10.0.1", "globals@17.14.0"]
         # Ignore any files that might contain jinja / bundles
         exclude: |
             (?x)^(
@@ -150,7 +150,7 @@ repos:
         types_or: [python, toml]
 
   - repo: https://github.com/semgrep/pre-commit
-    rev: v1.185.0
+    rev: v1.187.0
     hooks:
       - id: semgrep
         name: "Rules of the architecture"
